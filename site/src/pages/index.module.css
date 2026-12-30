@@ -23,8 +23,10 @@
 }
 
 .heroOutlineButton {
+  --ifm-button-color: #ffffff;
+  --ifm-button-border-color: rgba(255, 255, 255, 0.85);
   color: #ffffff;
-  border-color: rgba(255, 255, 255, 0.85);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
 }
 
 .heroOutlineButton:hover,
