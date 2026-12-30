@@ -1,4 +1,4 @@
-name: Deploy Docusaurus Docs to Pages
+name: Deploy VitePress Docs to Pages
 
 on:
   push:
@@ -29,17 +29,17 @@ jobs:
           cache: "npm"
           cache-dependency-path: "site/package-lock.json"
 
-      - name: Install Docusaurus dependencies (scripts disabled)
+      - name: Install VitePress dependencies (scripts disabled)
         working-directory: ./site
         run: npm ci --ignore-scripts
 
-      - name: Build Docusaurus static site
+      - name: Build VitePress static site
         working-directory: ./site
         run: npm run build
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: "./site/build"
+          path: "./site/.vitepress/dist"
 
   deploy:
     environment:
