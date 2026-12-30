@@ -16,5 +16,5 @@ GEMINI.md
 .agents/
 .agent/
 site/node_modules/
-site/.vitepress/cache/
-site/.vitepress/dist/
+site/build/
+site/.docusaurus/

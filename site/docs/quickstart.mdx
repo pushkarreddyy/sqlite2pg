@@ -1,29 +1,47 @@
-# Quickstart & Tool Comparison
+---
+id: quickstart
+title: Quickstart & Tool Comparison
+sidebar_position: 1
+---
 
-Migrate local SQLite, LibSQL, or Turso databases directly into PostgreSQL, Supabase, Neon, or AWS RDS with zero C/Lisp compiler dependencies.
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
 
-## Basic Usage
+Migrate local SQLite, LibSQL, or Turso databases directly into PostgreSQL, Supabase, Neon, or AWS RDS with **Node.js `>= 22.5.0`**—with zero Common Lisp (`sbcl`) or native C compiler dependencies.
 
-::: code-group
+## Usage Workflows
 
-```bash [PostgreSQL Output]
+<Tabs>
+  <TabItem value="postgres" label="PostgreSQL File" default>
+
+```bash
 npx sqlite2pg ./app.db -o migration.sql
 psql "$DATABASE_URL" < migration.sql
 ```
 
-```bash [Supabase Target]
+  </TabItem>
+  <TabItem value="supabase" label="Supabase RLS Target">
+
+```bash
 npx sqlite2pg ./app.db -o migration.sql --target supabase
 ```
 
-```bash [Direct Live Stream]
+  </TabItem>
+  <TabItem value="live" label="Direct Stream">
+
+```bash
 npx sqlite2pg ./app.db --conn "postgres://postgres:password@db.supabase.co:5432/postgres"
 ```
 
-```bash [Schema Dry-Run]
+  </TabItem>
+  <TabItem value="dry" label="Schema Dry-Run">
+
+```bash
 npx sqlite2pg ./app.db --dry-run --verbose
 ```
 
-:::
+  </TabItem>
+</Tabs>
 
 ## Why `sqlite2pg` vs Alternatives
 
