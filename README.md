@@ -10,6 +10,8 @@
 [![Tests](https://img.shields.io/badge/tests-passing-brightgreen.svg)](tests)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
+[**Live Documentation & Interactive DDL Playground**](https://pushkarreddyy.github.io/sqlite2pg/)
+
 Migrates local SQLite, LibSQL, and Turso databases directly to Supabase, Neon, AWS RDS, or standard PostgreSQL instances with strict types, transaction wrapping, and sequence synchronization.
 
 ```
