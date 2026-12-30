@@ -22,7 +22,13 @@ function HomepageHeader() {
           <Link className="button button--secondary button--lg" to="/docs/quickstart">
             Quickstart Guide
           </Link>
-          <Link className="button button--outline button--secondary button--lg" to="/playground">
+          <Link
+            className={clsx(
+              'button button--outline button--lg',
+              styles.heroOutlineButton
+            )}
+            to="/playground"
+          >
             Try DDL Playground
           </Link>
         </div>
